@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body { background: #000; color: #ff0000; font-family: sans-serif; text-align: center; margin: 0; padding: 20px; }
+  .container { border: 2px solid #ff0000; border-radius: 20px; padding: 20px; background: rgba(20, 0, 0, 0.9); box-shadow: 0 0 20px #ff0000; max-width: 300px; margin: auto; }
+  
+  /* Logo Style */
+  .logo { width: 120px; height: 120px; border-radius: 15px; border: 2px solid #ff0000; margin-bottom: 15px; object-fit: cover; }
+  
+  input[type="text"] { width: 85%; padding: 12px; background: #111; color: #ff0000; border: 1px solid #ff0000; border-radius: 8px; text-align: center; margin-bottom: 10px; }
+  button { width: 90%; padding: 12px; background: #ff0000; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+  
+  .menu-page { display: none; }
+  .row { display: flex; justify-content: space-between; align-items: center; margin: 15px 0; border-bottom: 1px solid #300; padding-bottom: 8px; }
+
+  /* Switch UI */
+  .switch { position: relative; width: 40px; height: 20px; }
+  .switch input { opacity: 0; width: 0; height: 0; }
+  .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background: #333; transition: .4s; border-radius: 20px; }
+  .slider:before { position: absolute; content: ""; height: 14px; width: 14px; left: 3px; bottom: 3px; background: white; transition: .4s; border-radius: 50%; }
+  input:checked + .slider { background: #ff0000; box-shadow: 0 0 10px #ff0000; }
+  input:checked + .slider:before { transform: translateX(20px); }
+</style>
+</head>
+<body>
+
+<div class="container" id="loginBox">
+  <h2>FERD VIP IOS</h2>
+  <input type="text" id="pass" placeholder="ENTER">
+  <button onclick="check()">LOGIN</button>
+</div>
+
+<div class="container menu-page" id="menuBox">
+  <h3 style="color: #fff; margin-top: 0;">MOD MENU ACTIVE</h3>
+  
+  <div class="row">
+    <span>ຍິງຕົວຖືກຫົວ (Auto)</span>
+    <label class="switch"><input type="checkbox"><span class="slider"></span></label>
+  </div>
+  
+  <div class="row">
+    <span>ດູດຫົວ (Magic)</span>
+    <label class="switch"><input type="checkbox"><span class="slider"></span></label>
+  </div>
+  
+  <div class="row">
+    <span>ກັນແແບນ (Anti-Ban)</span>
+    <label class="switch"><input type="checkbox"><span class="slider"></span></label>
+  </div>
+
+  <button onclick="location.href='potatso://'" style="background:#444; margin-top:10px;">OPEN POTATSO</button>
+  <p style="font-size: 10px; color: #666; margin-top: 10px;">ID: FERD_VIP_USER</p>
+</div>
+
+<script>
+  function check() {
+    var k = document.getElementById("pass").value;
+    if(k == "FERD99") {
+      document.getElementById("loginBox").style.display = "none";
+      document.getElementById("menuBox").style.display = "block";
+    } else {
+      alert("ຄີບໍ່ຖືກຕ້ອງ!");
+    }
+  }
+</script>
+
+</body>
+</html>
